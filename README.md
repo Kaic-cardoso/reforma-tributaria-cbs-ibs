@@ -4,6 +4,12 @@ Motor de cálculo em PHP para a reforma tributária brasileira (EC 132/2023 e LC
 
 É o motor do simulador gratuito que está no ar em **[techwolf.com.br/simulador-reforma-tributaria.html](https://techwolf.com.br/simulador-reforma-tributaria.html)**.
 
+## Por que este motor
+
+- **Roda sozinho em PHP.** Não precisa do servidor Java da Receita nem de API externa paga: basta PHP com SQLite. Funciona em hospedagem compartilhada comum, onde estão muitas lojas virtuais e sistemas pequenos.
+- **Item a item, pelo NCM ou NBS.** Cada produto recebe a classificação tributária e as reduções certas, e uma lista inteira pode ser calculada de uma vez.
+- **Planejamento, não só apuração.** A [calculadora oficial do Simples Nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional) calcula o imposto de cada nota com as alíquotas que o PGDAS já apurou para a empresa. Ela não compara regimes. Este motor responde à pergunta anterior: vale mais ficar no Simples puro, ir para o híbrido ou como fica o Lucro Presumido?
+
 ## O que ele calcula
 
 | Ação | O que faz |
