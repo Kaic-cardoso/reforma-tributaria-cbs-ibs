@@ -1,0 +1,7 @@
+api/dados/*.sqlite
+api/dados/*.db
+*.zip
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,38 @@
+### Informações da base
+GET http://localhost:8000/simulador.php?acao=info
+
+### Buscar produto pelo nome
+GET http://localhost:8000/simulador.php?acao=buscar&tipo=ncm&q=camiseta
+
+### Classificações possíveis para um NCM
+GET http://localhost:8000/simulador.php?acao=opcoes&tipo=ncm&codigo=61091000&ano=2027
+
+### Alíquotas sugeridas para o ano
+GET http://localhost:8000/simulador.php?acao=aliquotas&ano=2027
+
+### CBS e IBS de um produto
+POST http://localhost:8000/simulador.php?acao=calcular
+Content-Type: application/json
+
+{"tipo": "ncm", "codigo": "61091000", "cClassTrib": "000001", "valor": "100", "ano": 2027}
+
+### Lista de itens
+POST http://localhost:8000/simulador.php?acao=lote
+Content-Type: application/json
+
+{"ano": 2027, "itens": [
+  {"tipo": "ncm", "codigo": "61091000", "valor": "59,90", "quantidade": "10", "descricao": "Camiseta"},
+  {"tipo": "nbs", "codigo": "126021000", "valor": "50"}
+]}
+
+### Simples puro x híbrido
+POST http://localhost:8000/simulador.php?acao=simples
+Content-Type: application/json
+
+{"anexo": "I", "rbt12": "600000", "receitaMes": "50000", "comprasCredito": "20000", "percentualB2B": "30"}
+
+### PIS e Cofins de hoje x CBS e IBS
+POST http://localhost:8000/simulador.php?acao=comparativo
+Content-Type: application/json
+
+{"regime": "presumido", "receitaMes": "100000", "comprasCredito": "40000"}
